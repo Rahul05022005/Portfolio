@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rahul Mohanty | Portfolio</title>
+
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #f5f5f5;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background:#0077ff;
+      color:#fff;
+      text-align:center;
+      padding:1.5rem 0;
+    }
+    header h1 { font-size:2rem; }
+    nav {
+      background:#333;
+      color:#fff;
+      display:flex;
+      justify-content:center;
+      gap:20px;
+      padding:10px;
+    }
+    nav a {
+      color:#fff;
+      text-decoration:none;
+      font-weight:bold;
+    }
+    nav a:hover { color:#00b7ff; }
+    section {
+      padding:2rem 10%;
+    }
+    h2 {
+      color:#0077ff;
+      margin-bottom:10px;
+    }
+    .skills ul {
+      display:grid;
+      grid-template-columns: repeat(auto-fit,minmax(120px,1fr));
+      gap:10px;
+      list-style:none;
+    }
+    .skills li {
+      background:#e0f0ff;
+      padding:8px;
+      border-radius:8px;
+      text-align:center;
+      font-weight:500;
+    }
+    .project {
+      background:#fff;
+      padding:1rem;
+      border-radius:8px;
+      margin-bottom:1rem;
+      box-shadow:0 2px 5px rgba(0,0,0,0.1);
+    }
+    footer {
+      background:#333;
+      color:#fff;
+      text-align:center;
+      padding:1rem;
+      margin-top:2rem;
+    }
+    button {
+      background:#0077ff;
+      color:white;
+      border:none;
+      padding:8px 14px;
+      border-radius:6px;
+      cursor:pointer;
+      margin-top:10px;
+    }
+    button:hover { background:#005fcc; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Rahul Mohanty</h1>
+    <p>Graduate Engineer Trainee | Aspiring Web Developer</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Hello! I’m Rahul Mohanty, a recent graduate passionate about technology and web development. 
+       I enjoy learning new technologies and applying logical thinking to solve real-world problems.</p>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <p><strong>B.Tech in Computer Science</strong> — Your College Name (Year of Passing)</p>
+    <p>CGPA: 8.2 / 10 (example)</p>
+  </section>
+
+  <section id="skills" class="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>JavaScript</li>
+      <li>C / C++</li>
+      <li>Python</li>
+      <li>DBMS</li>
+    </ul>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="project">
+      <h3>Personal Portfolio Website</h3>
+      <p>This website was created using HTML, CSS, and JavaScript to showcase my education, skills, and projects. 
+         It is responsive and simple, built for my placement interview at LTIMindtree.</p>
+    </div>
+    <div class="project">
+      <h3>Mini To-Do List (Practice)</h3>
+      <p>A simple app that lets users add, mark, and delete tasks using JavaScript and LocalStorage.</p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: <a href="mailto:rahul.mohanty@example.com">rahul.mohanty@example.com</a></p>
+    <p>LinkedIn: <a href="https://linkedin.com/in/yourprofile" target="_blank">linkedin.com/in/yourprofile</a></p>
+    <button onclick="sayThanks()">Send Message</button>
+  </section>
+
+  <footer>
+    <p>© 2025 Rahul Mohanty. All rights reserved.</p>
+  </footer>
+
+  <script>
+    function sayThanks() {
+      alert("Thank you for visiting my portfolio!");
+    }
+  </script>
+
+</body>
+</html>
